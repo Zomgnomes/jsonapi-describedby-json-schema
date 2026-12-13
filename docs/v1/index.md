@@ -114,7 +114,7 @@ Shared sub-schemas referenced by method definitions **MUST** reside in the root 
   "$id": "https://example.com",
   "title": "Articles Endpoint Operations",
   "type": "object",
-  "\$defs": {
+  "$defs": {
     "ArticleCreateAttributes": {
       "type": "object",
       "required": ["title"],
