@@ -1,9 +1,9 @@
 ---
 layout: default
-title: JSON:API Introspective Write-Schema Profile v1
+title: JSON:API described by JSON Schema Profile v1
 ---
 
-# JSON:API Introspective Write-Schema Profile (v1)
+# JSON:API described by JSON Schema Profile (v1)
 
 * **Canonical Profile URI:** `https://zomgnomes.github.io/jsonapi-describedby-json-schema/v1/`
 * **Status:** `Stable`
